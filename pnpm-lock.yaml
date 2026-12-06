@@ -276,8 +276,8 @@ importers:
   packages/spindle-tokens:
     devDependencies:
       '@figma/rest-api-spec':
-        specifier: 0.43.0
-        version: 0.43.0
+        specifier: 0.47.0
+        version: 0.47.0
       '@types/lodash.setwith':
         specifier: 4.3.9
         version: 4.3.9
@@ -1508,8 +1508,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@figma/rest-api-spec@0.43.0':
-    resolution: {integrity: sha512-sbFm28WM8MsawyLSYO9Ddne+8xytWU5D7oCOOWyzRvLpd9InFHihC37dQBVJVzAVyT7HpwYtU4wlm+ALogC38g==}
+  '@figma/rest-api-spec@0.47.0':
+    resolution: {integrity: sha512-gU1Z8kF+cXyMREA+0mHVkKF4d6641zsDR7rLxJXIxa4r60SJzrK+etSrumiSWmyoYe/xkkCgTmm7lk0R/KzKDg==}
 
   '@formatjs/ecma402-abstract@2.3.6':
     resolution: {integrity: sha512-HJnTFeRM2kVFVr5gr5kH1XP6K0JcJtE7Lzvtr3FS/so5f1kpsqqqxy5JF+FRaO6H2qmcMfAUIox7AJteieRtVw==}
@@ -10991,7 +10991,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@figma/rest-api-spec@0.43.0': {}
+  '@figma/rest-api-spec@0.47.0': {}
 
   '@formatjs/ecma402-abstract@2.3.6':
     dependencies:
