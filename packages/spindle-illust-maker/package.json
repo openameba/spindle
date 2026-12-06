@@ -32,7 +32,7 @@
     "illust:offsets:head": "node scripts/get-head-offsets.mjs"
   },
   "devDependencies": {
-    "@openameba/spindle-ui": "3.3.0",
+    "@openameba/spindle-ui": "3.5.0",
     "@types/react": "19.0.0",
     "@types/react-dom": "19.0.0",
     "@vitejs/plugin-react": "4.7.0",
