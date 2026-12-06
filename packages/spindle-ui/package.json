@@ -79,7 +79,7 @@
     "@testing-library/user-event": "14.6.7",
     "@types/react": "19.2.17",
     "@vitest/ui": "4.1.11",
-    "@vscode/web-custom-data": "0.6.3",
+    "@vscode/web-custom-data": "0.6.4",
     "autoprefixer": "10.6.1",
     "bundlewatch": "0.4.2",
     "cssnano": "8.0.10",
