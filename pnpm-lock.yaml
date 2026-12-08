@@ -192,13 +192,13 @@ importers:
         version: 4.7.0(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))
       '@vitest/browser-playwright':
         specifier: 4.1.12
-        version: 4.1.12(playwright@1.63.0)(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))(vitest@4.1.12)
+        version: 4.1.12(playwright@1.65.1)(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))(vitest@4.1.12)
       ameba-color-palette.css:
         specifier: 4.17.0
         version: 4.17.0
       playwright:
-        specifier: 1.63.0
-        version: 1.63.0
+        specifier: 1.65.1
+        version: 1.65.1
       react:
         specifier: 19.0.0
         version: 19.0.0
@@ -7461,13 +7461,13 @@ packages:
     resolution: {integrity: sha512-HRDzbaKjC+AOWVXxAU/x54COGeIv9eb+6CkDSQoNTt4XyWoIJvuPsXizxu/Fr23EiekbtZwmh1IcIG/l/a10GQ==}
     engines: {node: '>=8'}
 
-  playwright-core@1.63.0:
-    resolution: {integrity: sha512-rYCsBF/M5HjUch52bbtVONEFjv6Xu8sm8h72dNlR5bzIE1fvC/bxgspzkjSfU+MweEMmPM8KJebG6nnyxo5mCg==}
+  playwright-core@1.65.1:
+    resolution: {integrity: sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.63.0:
-    resolution: {integrity: sha512-+7ziBLidS4NaNCdt57SUDT+wYmmd5fmiQejUic/kb+YsYSCPyOOE9sebzMjNmQrsnNpDJqd4WHvV/8lfKfUDUg==}
+  playwright@1.65.1:
+    resolution: {integrity: sha512-vJ1FuoOrNwOKHUIVEvSt3jT1L+wjjDpwhwIstKtfvTh8XIG4FG4bIFuvNdMxi81LGfAhUgUZleVFaOLY4RIUUw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -13096,11 +13096,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@vitest/browser-playwright@4.1.12(playwright@1.63.0)(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))(vitest@4.1.12)':
+  '@vitest/browser-playwright@4.1.12(playwright@1.65.1)(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))(vitest@4.1.12)':
     dependencies:
       '@vitest/browser': 4.1.12(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))(vitest@4.1.12)
       '@vitest/mocker': 4.1.12(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))
-      playwright: 1.63.0
+      playwright: 1.65.1
       tinyrainbow: 3.1.0
       vitest: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@24.19.4)(@vitest/browser-playwright@4.1.12)(@vitest/ui@4.1.12)(jiti@2.6.1)(jsdom@29.1.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1)
     transitivePeerDependencies:
@@ -18019,11 +18019,11 @@ snapshots:
     dependencies:
       find-up: 4.1.0
 
-  playwright-core@1.63.0: {}
+  playwright-core@1.65.1: {}
 
-  playwright@1.63.0:
+  playwright@1.65.1:
     dependencies:
-      playwright-core: 1.63.0
+      playwright-core: 1.65.1
 
   plur@5.1.0:
     dependencies:
@@ -20674,7 +20674,7 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
       '@types/node': 24.19.4
-      '@vitest/browser-playwright': 4.1.12(playwright@1.63.0)(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))(vitest@4.1.12)
+      '@vitest/browser-playwright': 4.1.12(playwright@1.65.1)(vite@6.3.5(@types/node@24.19.4)(jiti@2.6.1)(terser@5.47.1)(tsx@4.22.4)(yaml@2.9.1))(vitest@4.1.12)
       '@vitest/ui': 4.1.12(vitest@4.1.12)
       jsdom: 29.1.1
     transitivePeerDependencies:
