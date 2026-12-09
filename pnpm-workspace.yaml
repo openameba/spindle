@@ -32,6 +32,6 @@ overrides:
   superstatic: 10.0.0
   axios: 1.21.1
   undici: 7.30.2
-  undici-types: 7.27.2
+  undici-types: 7.30.2
   semver: 7.8.6
   chokidar: 5.0.0
