@@ -8,7 +8,7 @@ overrides:
   superstatic: 10.0.0
   axios: 1.21.1
   undici: 7.30.2
-  undici-types: 7.27.2
+  undici-types: 7.30.2
   semver: 7.8.6
   chokidar: 5.0.0
 
@@ -9274,8 +9274,8 @@ packages:
     resolution: {integrity: sha512-nWJ91DjeOkej/TA8pXQ3myruKpKEYgqvpw9lz4OPHj/NWFNluYrjbz9j01CJ8yKQd2g4jFoOkINCTW2I5LEEyw==}
     engines: {node: '>= 0.4'}
 
-  undici-types@7.27.2:
-    resolution: {integrity: sha512-cH9f42mHuljpNuoS47sWDDWXVxWnJgYCzHVUlr3tn7+HVx0L6QSO+VG5qgzT4kXkR2K8ZsReaT5bupam6RNAEQ==}
+  undici-types@7.30.2:
+    resolution: {integrity: sha512-Vx15rZHtDo7X+sZVzcecz08ooRvEa0cjSs8z85v/jRRf81BT1m9eaoMI4gxvaNwgQg2IgkfjJ45dMpKrSl0zEQ==}
 
   undici@7.30.2:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
@@ -13009,15 +13009,15 @@ snapshots:
 
   '@types/node@22.19.19':
     dependencies:
-      undici-types: 7.27.2
+      undici-types: 7.30.2
 
   '@types/node@24.19.2':
     dependencies:
-      undici-types: 7.27.2
+      undici-types: 7.30.2
 
   '@types/node@24.19.4':
     dependencies:
-      undici-types: 7.27.2
+      undici-types: 7.30.2
 
   '@types/normalize-package-data@2.4.4': {}
 
@@ -20285,7 +20285,7 @@ snapshots:
       has-symbols: 1.1.0
       which-boxed-primitive: 1.1.1
 
-  undici-types@7.27.2: {}
+  undici-types@7.30.2: {}
 
   undici@7.30.2: {}
 
