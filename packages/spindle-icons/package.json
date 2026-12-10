@@ -26,7 +26,7 @@
   "devDependencies": {
     "@types/cli-progress": "3.11.6",
     "@types/node": "24.19.4",
-    "axios": "1.21.1",
+    "axios": "1.22.0",
     "cli-progress": "3.12.0",
     "figma-api": "1.12.0",
     "npm-run-all2": "9.1.0",
