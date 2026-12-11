@@ -222,14 +222,14 @@ importers:
     dependencies:
       '@modelcontextprotocol/sdk':
         specifier: ^1.25.1
-        version: 1.29.0(@cfworker/json-schema@4.1.7)(zod@4.4.3)
+        version: 1.29.0(@cfworker/json-schema@4.1.8)(zod@4.4.3)
       zod:
         specifier: ^4.1.9
         version: 4.4.3
     devDependencies:
       '@cfworker/json-schema':
-        specifier: 4.1.7
-        version: 4.1.7
+        specifier: 4.1.8
+        version: 4.1.8
       '@openameba/spindle-tokens':
         specifier: workspace:*
         version: link:../spindle-tokens
@@ -258,7 +258,7 @@ importers:
         version: 4.0.2
       firebase-tools:
         specifier: 15.38.1
-        version: 15.38.1(@cfworker/json-schema@4.1.7)(@types/node@24.19.4)
+        version: 15.38.1(@cfworker/json-schema@4.1.8)(@types/node@24.19.4)
       puppeteer:
         specifier: 25.12.0
         version: 25.12.0(yauzl@2.10.0)
@@ -271,7 +271,7 @@ importers:
     devDependencies:
       firebase-tools:
         specifier: 15.38.1
-        version: 15.38.1(@cfworker/json-schema@4.1.7)(@types/node@24.19.4)
+        version: 15.38.1(@cfworker/json-schema@4.1.8)(@types/node@24.19.4)
 
   packages/spindle-tokens:
     devDependencies:
@@ -389,7 +389,7 @@ importers:
         version: 1.12.0
       firebase-tools:
         specifier: 15.38.1
-        version: 15.38.1(@cfworker/json-schema@4.1.7)(@types/node@24.19.4)
+        version: 15.38.1(@cfworker/json-schema@4.1.8)(@types/node@24.19.4)
       jsdom:
         specifier: 29.1.1
         version: 29.1.1
@@ -749,8 +749,8 @@ packages:
   '@cacheable/utils@2.4.1':
     resolution: {integrity: sha512-eiFgzCbIneyMlLOmNG4g9xzF7Hv3Mga4LjxjcSC/ues6VYq2+gUbQI8JqNuw/ZM8tJIeIaBGpswAsqV2V7ApgA==}
 
-  '@cfworker/json-schema@4.1.7':
-    resolution: {integrity: sha512-X/SpuO5UlfOsqkKSBKSlBUjp7oO22MspkhhqeaoU8aKOF6m8SR5Lue0kX/jujURN4xEvHa0ntWA2V3/DmXqN6w==}
+  '@cfworker/json-schema@4.1.8':
+    resolution: {integrity: sha512-VwbbNDbsYFimYnp9xSdm37HwWj8EAomlWWdPB37wzxUF6CREMB5jXvJB2+/EwLiOVmbyotefzWekLWCwVhMM8Q==}
 
   '@changesets/apply-release-plan@7.1.1':
     resolution: {integrity: sha512-9qPCm/rLx/xoOFXIHGB229+4GOL76S4MC+7tyOuTsR6+1jYlfFDQORdvwR5hDA6y4FL2BPt3qpbcQIS+dW85LA==}
@@ -10437,7 +10437,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@cfworker/json-schema@4.1.7': {}
+  '@cfworker/json-schema@4.1.8': {}
 
   '@changesets/apply-release-plan@7.1.1':
     dependencies:
@@ -11608,7 +11608,7 @@ snapshots:
     dependencies:
       zod: 4.4.3
 
-  '@modelcontextprotocol/sdk@1.29.0(@cfworker/json-schema@4.1.7)(zod@4.4.3)':
+  '@modelcontextprotocol/sdk@1.29.0(@cfworker/json-schema@4.1.8)(zod@4.4.3)':
     dependencies:
       '@hono/node-server': 1.19.14(hono@4.12.21)
       ajv: 8.20.0
@@ -11628,11 +11628,11 @@ snapshots:
       zod: 4.4.3
       zod-to-json-schema: 3.25.2(zod@4.4.3)
     optionalDependencies:
-      '@cfworker/json-schema': 4.1.7
+      '@cfworker/json-schema': 4.1.8
     transitivePeerDependencies:
       - supports-color
 
-  '@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.7)':
+  '@modelcontextprotocol/sdk@1.32.2(@cfworker/json-schema@4.1.8)':
     dependencies:
       '@hono/node-server': 1.19.14(hono@4.12.21)
       ajv: 8.20.0
@@ -11652,7 +11652,7 @@ snapshots:
       zod: 4.4.3
       zod-to-json-schema: 3.25.2(zod@4.4.3)
     optionalDependencies:
-      '@cfworker/json-schema': 4.1.7
+      '@cfworker/json-schema': 4.1.8
     transitivePeerDependencies:
       - supports-color
 
@@ -15350,14 +15350,14 @@ snapshots:
       locate-path: 6.0.0
       path-exists: 4.0.0
 
-  firebase-tools@15.38.1(@cfworker/json-schema@4.1.7)(@types/node@24.19.4):
+  firebase-tools@15.38.1(@cfworker/json-schema@4.1.8)(@types/node@24.19.4):
     dependencies:
       '@electric-sql/pglite': 0.3.16
       '@electric-sql/pglite-tools': 0.2.21(@electric-sql/pglite@0.3.16)
       '@google-cloud/cloud-sql-connector': 1.10.0
       '@google-cloud/pubsub': 5.3.0
       '@inquirer/prompts': 7.10.1(@types/node@24.19.4)
-      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.7)
+      '@modelcontextprotocol/sdk': 1.32.2(@cfworker/json-schema@4.1.8)
       abort-controller: 3.0.0
       ajv: 8.20.0
       ajv-formats: 3.0.1
