@@ -1,5 +1,11 @@
 # Change Log
 
+## 3.6.0
+
+### Minor Changes
+
+- [#2268](https://github.com/openameba/spindle/pull/2268) [`0160ddb`](https://github.com/openameba/spindle/commit/0160ddb12cd635bbf226d7e55313f017999696b9) Thanks [@github-actions](https://github.com/apps/github-actions)! - Add new icons (align_image_center, align_image_left, align_image_right, flip)
+
 ## 3.5.0
 
 ### Minor Changes
