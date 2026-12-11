@@ -2304,6 +2304,114 @@
       "component": "Quotation",
       "id": "Quotation",
       "componentName": "Quotation"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15260-587",
+      "component": "PersonMinus",
+      "id": "PersonMinus",
+      "componentName": "PersonMinus"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15260-589",
+      "component": "PersonMinusFill",
+      "id": "PersonMinusFill",
+      "componentName": "PersonMinusFill"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15258-586",
+      "component": "Logout",
+      "id": "Logout",
+      "componentName": "Logout"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15270-583",
+      "component": "Passkey",
+      "id": "Passkey",
+      "componentName": "Passkey"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15270-585",
+      "component": "PasskeyFill",
+      "id": "PasskeyFill",
+      "componentName": "PasskeyFill"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15194-576",
+      "component": "Faceid",
+      "id": "Faceid",
+      "componentName": "Faceid"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15195-581",
+      "component": "Password",
+      "id": "Password",
+      "componentName": "Password"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15255-583",
+      "component": "ShieldLock",
+      "id": "ShieldLock",
+      "componentName": "ShieldLock"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15275-583",
+      "component": "ShieldLockFill",
+      "id": "ShieldLockFill",
+      "componentName": "ShieldLockFill"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15314-596",
+      "component": "FaceidBold",
+      "id": "FaceidBold",
+      "componentName": "FaceidBold"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15318-592",
+      "component": "PasswordBold",
+      "id": "PasswordBold",
+      "componentName": "PasswordBold"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15321-592",
+      "component": "LogoutBold",
+      "id": "LogoutBold",
+      "componentName": "LogoutBold"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15376-585",
+      "component": "PaidArticle",
+      "id": "PaidArticle",
+      "componentName": "PaidArticle"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15376-589",
+      "component": "PaidArticleFill",
+      "id": "PaidArticleFill",
+      "componentName": "PaidArticleFill"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15403-592",
+      "component": "AlignImageLeft",
+      "id": "AlignImageLeft",
+      "componentName": "AlignImageLeft"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15403-593",
+      "component": "AlignImageRight",
+      "id": "AlignImageRight",
+      "componentName": "AlignImageRight"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15403-594",
+      "component": "Flip",
+      "id": "Flip",
+      "componentName": "Flip"
+    },
+    {
+      "url": "https://www.figma.com/design/G445fTskctZn7y3gkmSp8xaT/icon?node-id=15403-591",
+      "component": "AlignImageCenter",
+      "id": "AlignImageCenter",
+      "componentName": "AlignImageCenter"
     }
   ]
 }

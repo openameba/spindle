@@ -12,6 +12,9 @@
 | album_add_fill | ![](../dist/svg/album_add_fill.svg) |
 | album_fill | ![](../dist/svg/album_fill.svg) |
 | align_center | ![](../dist/svg/align_center.svg) |
+| align_image_center | ![](../dist/svg/align_image_center.svg) |
+| align_image_left | ![](../dist/svg/align_image_left.svg) |
+| align_image_right | ![](../dist/svg/align_image_right.svg) |
 | align_left | ![](../dist/svg/align_left.svg) |
 | align_right | ![](../dist/svg/align_right.svg) |
 | all_fill | ![](../dist/svg/all_fill.svg) |
@@ -164,6 +167,7 @@
 | flash | ![](../dist/svg/flash.svg) |
 | flash_auto | ![](../dist/svg/flash_auto.svg) |
 | flash_off | ![](../dist/svg/flash_off.svg) |
+| flip | ![](../dist/svg/flip.svg) |
 | flowervase | ![](../dist/svg/flowervase.svg) |
 | folder | ![](../dist/svg/folder.svg) |
 | folder_fill | ![](../dist/svg/folder_fill.svg) |
