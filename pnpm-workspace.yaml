@@ -31,7 +31,7 @@ peerDependencyRules:
 overrides:
   superstatic: 10.0.0
   axios: 1.22.0
-  undici: 7.30.3
+  undici: 7.30.5
   undici-types: 7.30.3
   semver: 7.8.6
   chokidar: 5.0.0
