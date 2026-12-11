@@ -7,7 +7,7 @@ settings:
 overrides:
   superstatic: 10.0.0
   axios: 1.22.0
-  undici: 7.30.3
+  undici: 7.30.5
   undici-types: 7.30.3
   semver: 7.8.6
   chokidar: 5.0.0
@@ -9265,8 +9265,8 @@ packages:
   undici-types@7.30.3:
     resolution: {integrity: sha512-Q+cvnsXYQLODOP78xg67imEdCjtYgjIDVwRl1k+2QLGna4quJbr5FRB3SPGPpLKYGWt8HfW+WrayEeIN7yh/4Q==}
 
-  undici@7.30.3:
-    resolution: {integrity: sha512-Zlb+QdzEW3+j3Yt5GyAycC7nFHhrGQaZhK0C65WWslTvEh11sN3G5EkBkboFt+dcNZEGSFuK3XoDSq6YqmXo5Q==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   unicode-emoji-modifier-base@1.0.0:
@@ -11022,7 +11022,7 @@ snapshots:
       strip-ansi: 6.0.1
       ts-morph: 27.0.2
       typescript: 6.0.3
-      undici: 7.30.3
+      undici: 7.30.5
       zod: 3.25.58
       zod-validation-error: 3.5.4(zod@3.25.58)
     transitivePeerDependencies:
@@ -15192,7 +15192,7 @@ snapshots:
       tcp-port-used: 1.0.2(supports-color@10.2.2)
       tmp: 0.2.5
       triple-beam: 1.4.1
-      undici: 7.30.3
+      undici: 7.30.5
       update-notifier-cjs: 5.1.7
       winston: 3.19.0
       winston-transport: 4.9.0
@@ -16337,7 +16337,7 @@ snapshots:
       saxes: 6.0.0
       symbol-tree: 3.2.4
       tough-cookie: 6.0.1
-      undici: 7.30.3
+      undici: 7.30.5
       w3c-xmlserializer: 5.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
@@ -17306,7 +17306,7 @@ snapshots:
       semver: 7.8.6
       tar: 7.5.24
       tinyglobby: 0.2.16
-      undici: 7.30.3
+      undici: 7.30.5
       which: 6.0.1
     optional: true
 
@@ -20070,7 +20070,7 @@ snapshots:
 
   undici-types@7.30.3: {}
 
-  undici@7.30.3: {}
+  undici@7.30.5: {}
 
   unicode-emoji-modifier-base@1.0.0: {}
 
