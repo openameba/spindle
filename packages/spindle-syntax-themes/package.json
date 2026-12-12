@@ -28,7 +28,7 @@
     "serve": "npx serve -p 5001"
   },
   "devDependencies": {
-    "@lhci/cli": "0.15.1",
+    "@lhci/cli": "0.16.1",
     "csso-cli": "4.0.2",
     "firebase-tools": "15.38.1",
     "puppeteer": "25.12.0"
